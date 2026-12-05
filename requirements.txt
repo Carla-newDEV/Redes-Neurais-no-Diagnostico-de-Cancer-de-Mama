@@ -113,7 +113,6 @@ Send2Trash==2.2.0
 six==1.17.0
 soupsieve==4.1.4
 stack-data==0.6.3
-tensorflow==2.22.0
 termcolor==3.3.0
 terminado==0.18.1
 threadpoolctl==3.8.0
